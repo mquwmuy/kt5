@@ -105,6 +105,6 @@
         left: 1200px;
     }
     90%{
-        transform: rotate(10deg);
+        transform: rotate(-10deg);
     }
 }
