@@ -1,0 +1,110 @@
+.scooter {
+    position: relative;
+    height: 500px;
+    width: 500px;
+    bottom: 0px;
+    animation-name: drive;
+    animation-duration: 5s;
+    animation-timing-function: ease-in-out;
+}
+
+.bottom {
+    position: absolute;
+    left: 100px;
+    bottom: 15px;
+    width: 150px;
+    height: 27px;
+    background-color: rgb(78, 41, 163);
+    border-radius: 30%;
+}
+.wheel1 {
+    position: absolute;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background-color: rgb(73, 73, 73);
+    bottom: 0px;
+    left: 95px;
+}
+.wheel2 {
+    position: absolute;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background-color: rgb(73, 73, 73);
+    bottom: 0px;
+    left: 225px;
+}
+.top {
+    position: absolute;
+    width: 20px;
+    height: 110px;
+    bottom: 30px;
+    left: 230px;
+    background-color: rgb(78, 41, 163);
+}
+.ryl {
+    position: absolute;
+    width: 60px;
+    height: 10px;
+    bottom: 125px;
+    left: 210px;
+    background-color: rgb(78, 41, 163);
+}
+.body {
+    position: absolute;
+    height: 70px;
+    width: 20px;
+    bottom: 70px;
+    left: 155px;
+    border: 5px solid black;
+    border-radius: 10px;
+}
+.head {
+    position: absolute;
+    width: 30px;
+    height: 30px;
+    bottom: 150px;
+    left: 155px;
+    border-radius: 50%;
+    border: 5px solid black;
+}
+.leg1 {
+    position: absolute;
+    width: 10px;
+    height: 40px;
+    bottom: 30px;
+    left: 158px;
+    background-color: black;
+    border-radius: 10px;
+}
+.leg2 {
+    position: absolute;
+    width: 10px;
+    height: 40px;
+    bottom: 30px;
+    left: 170px;
+    background-color: black;
+    border-radius: 10px;
+}
+.hand1 {
+    position: absolute;
+    width: 60px;
+    height: 10px;
+    bottom: 130px;
+    left: 165px;
+    background-color: black;
+    border-radius: 10px;
+}
+
+@keyframes drive {
+    from {
+        left: -350px;
+    }
+    to {
+        left: 1200px;
+    }
+    90%{
+        transform: rotate(10deg);
+    }
+}
