@@ -3,6 +3,7 @@
     height: 500px;
     width: 500px;
     bottom: 0px;
+    left: 1400px;
     animation-name: drive;
     animation-duration: 5s;
     animation-timing-function: ease-in-out;
@@ -102,7 +103,7 @@
         left: -350px;
     }
     to {
-        left: 1200px;
+        left: 1400px;
     }
     90%{
         transform: rotate(-10deg);
